@@ -289,18 +289,18 @@
   resolved "https://registry.yarnpkg.com/@types/json-schema/-/json-schema-7.0.15.tgz#596a1747233694d50f6ad8a7869fcb6f56cf5841"
   integrity sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==
 
-ac-custom-error@^2.0.11:
-  version "2.0.11"
-  resolved "https://registry.yarnpkg.com/ac-custom-error/-/ac-custom-error-2.0.11.tgz#f7a399192549a54fe491ff46034a848f8a7f55c8"
-  integrity sha512-yZguPn/+/drUqw2YTvkLiMhcZsJA+lXbvonEhZpIlzbzhNKdAJAy7+hN8WQ8bgFFp4YMGgqoecEYdftMMCedqQ==
+ac-custom-error@^2.0.12:
+  version "2.0.12"
+  resolved "https://registry.yarnpkg.com/ac-custom-error/-/ac-custom-error-2.0.12.tgz#7918bfd29f6fbaeb8a0061000fc2c080c4b31ffc"
+  integrity sha512-kFJzg0117HJmoxTemoc/gQTha6mOZ3FJ/AX7VwaIZN6HuywsJ9dYcaIatKfj2CF9ICxGmVNE4tZFW21l3zPQxA==
 
-ac-ip@^5.0.10:
-  version "5.0.10"
-  resolved "https://registry.yarnpkg.com/ac-ip/-/ac-ip-5.0.10.tgz#34861b4d1938798109b68361a20fff2dccb5502c"
-  integrity sha512-lL2b1oI+wDM7iAOW9Z+OEBA1m2uJmkzxokMazsbq7HcfFYu0cZwWZTRfjvzLPJxCVZN+8/ekb5ZGsIQLxUYigw==
+ac-ip@^5.0.12:
+  version "5.0.12"
+  resolved "https://registry.yarnpkg.com/ac-ip/-/ac-ip-5.0.12.tgz#e2364f4fd11054a49d9014580b1766bb18850fad"
+  integrity sha512-rEvB83ksBXM2qGr07VBiFtWikgGBfouiOIownrQUAuYLjom3dTS/ZW59Rx+ZM64bKE7BZ7OGXHv9j6F57GDeCg==
   dependencies:
-    ac-custom-error "^2.0.11"
-    ip-address "^10.7.6"
+    ac-custom-error "^2.0.12"
+    ip-address "^10.7.7"
     lodash "4.x"
 
 ac-semantic-release@^1.0.5:
@@ -736,10 +736,10 @@ ioredis@^6.1.0:
     redis-errors "1.2.0"
     standard-as-callback "2.1.0"
 
-ip-address@^10.7.6:
-  version "10.7.6"
-  resolved "https://registry.yarnpkg.com/ip-address/-/ip-address-10.7.6.tgz#e3c06961cedf352494c06c916c696cfdb11068dd"
-  integrity sha512-00LYkM6byILa9eQIx6qoaXCM40xTLd56AZ4vyaPW3YTyb49VZYPo5xsiAq4tuQ54GH4R7gVdYScJ1B7B77PuTg==
+ip-address@^10.7.7:
+  version "10.7.7"
+  resolved "https://registry.yarnpkg.com/ip-address/-/ip-address-10.7.7.tgz#19be86d3be85c575049cf320df9dbd04841f7c72"
+  integrity sha512-He15rAs4jip5AEAz7XM9L+S6Y8LBMIDj6YewbYuJfmDnOCKWb+3TLOGnHFBTAIW7wpm5ohtZ+Xyo5PEaG+O2vQ==
 
 is-extglob@^2.1.1:
   version "2.1.1"
