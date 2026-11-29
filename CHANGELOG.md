@@ -1,3 +1,12 @@
+## [4.0.15](https://github.com/admiralcloud/ac-geoip/compare/v4.0.14..v4.0.15) (2026-11-29 14:22:40)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [025237466560a5c2872b85771be282de0349d2a8](https://github.com/admiralcloud/ac-geoip/commit/025237466560a5c2872b85771be282de0349d2a8)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [4.0.14](https://github.com/admiralcloud/ac-geoip/compare/v4.0.13..v4.0.14) (2026-11-08 12:30:42)
 
 
